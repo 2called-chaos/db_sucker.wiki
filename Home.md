@@ -1,1 +1,1 @@
-* Cookbook
+* [[Cookbook|Cookbook]]
